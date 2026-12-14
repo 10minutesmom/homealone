@@ -2,13 +2,13 @@ import requests
 
 def send_sms(msg) :
 
-    API_key = '2pq3omszojd4g9838hdtczxw2lh7roo2'
+    API_key = "deleted"
 
     payload = {
         "key": API_key,
-        "user_id": 'kys2312',
-        "sender": '01046552302',
-        "receiver": '01046552302',
+        "user_id": "deleted",
+        "sender": "deleted",
+        "receiver": "deleted",
         "msg": msg,
         "testmode_yn":'Y'
     }
